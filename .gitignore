@@ -1,4 +1,5 @@
 node_modules/
+monitoring/
 .env
 dist/
 build/
