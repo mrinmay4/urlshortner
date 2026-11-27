@@ -12,10 +12,7 @@ auto-categorization, phishing detection, branded QR codes).
 See [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) for the high-level
 design, every pattern above explained with where it lives in the code, and
 step-by-step data flow walkthroughs. See [`docs/API.md`](./docs/API.md) for
-the full request/response reference, including the Socket.io events.
-
-## Stack
-
+the full request/response reference, including the Socket.io 
 | Layer | Tech |
 |---|---|
 | Frontend | React 19, Vite, Material UI, custom "Signal & Ink" design system (light/dark mode) |
